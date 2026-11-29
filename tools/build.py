@@ -359,6 +359,7 @@ def page():
 <p class="lead">Is this person really allowed to help me with my immigration case? Check the official lists before you pay or sign.</p>
 {en}
 </div>
+<section class="panel no-print" id="mas-ayuda"><div class="es"><h2 id="mas-ayuda-h">Más ayuda</h2><p>Otras páginas gratuitas que te pueden servir.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/renueva-daca-az/">Renueva tu DACA</a><a class="btn secondary" href="https://brianallengit.github.io/ser-querido-detenido-az/">Un ser querido detenido</a><a class="btn secondary" href="https://brianallengit.github.io/">Ayuda en Phoenix: todas las herramientas</a></div></div><div class="en" lang="en"><h2 id="mas-ayuda-h-en">More help</h2><p>Other free pages that may help.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/renueva-daca-az/?lang=en"><span lang="en">Renew your DACA</span></a><a class="btn secondary" href="https://brianallengit.github.io/ser-querido-detenido-az/?lang=en"><span lang="en">A loved one was detained</span></a><a class="btn secondary" href="https://brianallengit.github.io/en/" lang="en">Help in Phoenix: all the tools</a></div></div></section>
 </main>
 
 <footer>
