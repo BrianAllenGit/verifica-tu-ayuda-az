@@ -14,6 +14,13 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHECKED = "2026-11-27"
 CHECKED_TXT = {"es": "27 de noviembre de 2026", "en": "November 27, 2026"}
+# Phone numbers on the 2011 flyer were re-checked on this later date (see the note under the flyer in the "check" section).
+PHONES_CHECKED = "2026-11-30"
+PHONES_CHECKED_TXT = {"es": "30 de noviembre de 2026", "en": "November 30, 2026"}
+PHONES_NOTE = {
+    "es": ('Revisamos los teléfonos el <time datetime="%s">%s</time>. Vigentes: Colegio de Abogados de Arizona (<a href="https://www.azbar.org/search-for-a-legal-professional/" rel="noopener noreferrer">azbar.org</a>), 602.252.4804; EOIR (<a href="https://www.justice.gov/eoir/customer-service-initiatives" rel="noopener noreferrer">servicio al cliente de EOIR</a>), 703-305-0289. Para denunciar fraude migratorio, use la <a href="https://www.justice.gov/eoir/fraud-and-abuse-prevention-program" rel="noopener noreferrer">página del Programa de Prevención de Fraude y Abuso de EOIR</a> (correo EOIR.Fraud.Program@usdoj.gov). Los teléfonos (602) 340-7239 y (703) 305-9029, y el teléfono de fraude de la hoja, que aparecen abajo ya no son vigentes.'),
+    "en": ('We checked these phone numbers on <time datetime="%s">%s</time>. Current: State Bar of Arizona (<a href="https://www.azbar.org/search-for-a-legal-professional/" rel="noopener noreferrer">azbar.org</a>), 602.252.4804; EOIR (<a href="https://www.justice.gov/eoir/customer-service-initiatives" rel="noopener noreferrer">EOIR customer service</a>), 703-305-0289. To report immigration fraud, use the <a href="https://www.justice.gov/eoir/fraud-and-abuse-prevention-program" rel="noopener noreferrer">EOIR Fraud and Abuse Prevention Program page</a> (email EOIR.Fraud.Program@usdoj.gov). The phone numbers (602) 340-7239 and (703) 305-9029, and the fraud phone number in the flyer, shown below are out of date.'),
+}
 SITE_URL = "https://brianallengit.github.io/verifica-tu-ayuda-az/"
 NAME = "Verifica tu ayuda · Arizona"
 E = html.escape
@@ -226,12 +233,13 @@ def content(lang):
 
     # 3 how to check
     sec("check", T("Cómo comprobar a alguien", "How to check someone"),
-        "<p>%s</p>%s<p>%s</p>%s%s" % (
+        "<p>%s</p>%s<p>%s</p><p>%s</p>%s%s" % (
             T("Esto lo dice la ACLU de Arizona.", "This is what the ACLU of Arizona says."),
             quote(lang, "az_%s_attorney" % lang),
             T("Esta hoja del Departamento de Justicia es de 2011 y solo existe en inglés. Se copia completa. Sus teléfonos y direcciones son de 2011 y no se revisaron.",
               "This Department of Justice flyer is from 2011. It is copied in full. Its phone numbers and addresses are from 2011 and were not re-checked.") if es else
             "This Department of Justice flyer is from 2011. It is copied in full. Its phone numbers and addresses are from 2011 and were not re-checked.",
+            PHONES_NOTE[lang] % (PHONES_CHECKED, PHONES_CHECKED_TXT[lang]),
             quote(lang, "eoir_flyer_en"),
             sources(lang, ["acluaz_" + lang, "eoir_flyer"])))
 
@@ -279,7 +287,7 @@ def jsonld_graph():
              "inLanguage": ["es", "en"], "publisher": {"@id": SITE_URL + "#org"}},
             {"@type": "WebPage", "@id": SITE_URL + "#webpage", "url": SITE_URL, "name": TEXT["title"], "description": TEXT["desc"],
              "inLanguage": ["es", "en"], "isPartOf": {"@id": SITE_URL + "#website"}, "publisher": {"@id": SITE_URL + "#org"},
-             "dateModified": CHECKED,
+             "dateModified": PHONES_CHECKED,
              "primaryImageOfPage": {"@type": "ImageObject", "url": SITE_URL + "og-image.png", "width": 1200, "height": 630},
              "about": {"@type": "Thing", "name": "Checking whether a person is allowed to give immigration legal help, and reporting notario fraud"}},
         ],
