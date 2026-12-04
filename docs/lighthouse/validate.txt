@@ -9,8 +9,8 @@ PASS robots meta
 PASS og:title = Verifica tu ayuda: ¿puede esta persona ayudarte de verdad?
 PASS og:description = ¿Esta persona puede ayudarte con tu caso de inmigración? Revisa las li
 PASS og:type = website
-PASS og:url = https://brianallengit.github.io/verifica-tu-ayuda-az/
-PASS og:image = https://brianallengit.github.io/verifica-tu-ayuda-az/og-image.png
+PASS og:url = https://camino.earth/verifica-tu-ayuda-az/
+PASS og:image = https://camino.earth/verifica-tu-ayuda-az/og-image.png
 PASS og:image:alt = Verifica tu ayuda, Arizona: ¿puede esta persona ayudarte con tu caso d
 PASS og:locale = es_US
 PASS og:locale:alternate = en_US
@@ -46,7 +46,7 @@ PASS JSON-LD @id references resolve
 PASS no FAQPage/HowTo (page has no real FAQ markup)
 PASS JSON-LD name/description match visible title/description
 PASS no real name in HTML (apart from the planned github.io host, same as Fresh Start)
-PASS self-test: a personal-name path on the host is not exempt (https://brianallengit.github.io/brian-allen/ still fails)
+PASS self-test: a personal-name path on the host is not exempt (https://camino.earth/brian-allen/ still fails)
 PASS robots.txt allows all and names sitemap
 PASS sitemap.xml loc and alternates
 PASS llms.txt starts with H1
