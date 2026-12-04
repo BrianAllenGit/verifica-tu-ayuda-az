@@ -15,8 +15,8 @@
 - Open the page, pick Spanish or English, follow the three steps. It works without JavaScript, stores nothing and has no analytics. The English view is the same page at ?lang=en.
 
 ## Key links
-- Page: https://brianallengit.github.io/verifica-tu-ayuda-az/
-- English view: https://brianallengit.github.io/verifica-tu-ayuda-az/?lang=en
+- Page: https://camino.earth/verifica-tu-ayuda-az/
+- English view: https://camino.earth/verifica-tu-ayuda-az/?lang=en
 
 ## Sources
 - EOIR Notario National Notice: https://www.justice.gov/eoir/notario-national-notice

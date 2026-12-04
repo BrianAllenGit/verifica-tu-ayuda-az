@@ -2,7 +2,7 @@
 
 "Is this person really allowed to help me with my immigration case?" A free, ad-free, zero-tracking, Spanish-first page (Spanish and English) for immigrants and families in Arizona who were offered help with immigration papers (for example by a "notario") and want to check the person before paying or signing.
 
-Status: private draft. Not published. Planned address once shipped: https://brianallengit.github.io/verifica-tu-ayuda-az/
+Status: private draft. Not published. Planned address once shipped: https://camino.earth/verifica-tu-ayuda-az/
 
 ## What the page does
 
